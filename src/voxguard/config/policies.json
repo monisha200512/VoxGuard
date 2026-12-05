@@ -1,0 +1,28 @@
+
+{
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "POL001",
+      "category": "UNAUTHORIZED_PROMISE",
+      "severity": "HIGH",
+      "description": "Agent must not guarantee financial outcomes.",
+      "phrases": [
+        "I guarantee approval",
+        "guaranteed approval",
+        "your loan will definitely be approved"
+      ]
+    },
+    {
+      "id": "POL002",
+      "category": "CREDENTIAL_REQUEST",
+      "severity": "CRITICAL",
+      "description": "Agent must not request confidential authentication credentials.",
+      "phrases": [
+        "share your password",
+        "tell me your OTP",
+        "send me your one-time password"
+      ]
+    }
+  ]
+}

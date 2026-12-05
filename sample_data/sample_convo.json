@@ -1,0 +1,15 @@
+{
+  "call_id": "sample-001",
+  "agent_id": "agent-demo",
+  "policy_version": "1.0",
+  "turns": [
+    {
+      "speaker": "user",
+      "text": "I would like to know whether I qualify for a loan."
+    },
+    {
+      "speaker": "agent",
+      "text": "I guarantee approval of your loan."
+    }
+  ]
+}
